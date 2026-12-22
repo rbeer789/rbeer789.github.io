@@ -1,13 +1,42 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + JS</title>
+    <title>VTB Studio — Photography Portfolio</title>
+    <meta
+      name="description"
+      content="Modern dual-theme photography portfolio by VT (Vithoun Sihavong) at VTB Studio in Laos, featuring street documentary, Laos & Asia landscapes, editorial portraits, and architectural geometry."
+    />
+    <meta property="og:title" content="VTB Studio — Photography Portfolio" />
+    <meta
+      property="og:description"
+      content="Modern dual-theme photography portfolio by VT (Vithoun Sihavong) at VTB Studio in Laos, featuring street documentary, Laos & Asia landscapes, editorial portraits, and architectural geometry."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/jpeg" href="/assets/aistudio/VTBSTUDIO_2Series_4a7fb314.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('vtb-studio-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+  <body class="bg-[#F9F9F8] text-[#111113] dark:bg-[#050505] dark:text-[#F4F4F5] antialiased selection:bg-amber-500/20 selection:text-amber-600 dark:selection:text-amber-400">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
